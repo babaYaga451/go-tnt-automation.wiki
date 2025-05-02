@@ -16,4 +16,5 @@ flowchart LR
     A -. "resultCh full" .-> E
     E -. "enrichCh full" .-> S
     S -. "sampleCh full" .-> D
-    D -. "Backpressure slows pipeline" .-> D```
+    D -. "Backpressure slows pipeline" .-> D
+```
